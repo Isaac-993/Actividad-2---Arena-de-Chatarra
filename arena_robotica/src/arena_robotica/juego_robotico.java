@@ -20,7 +20,12 @@ public class juego_robotico {
 		System.out.println("INICIACION");
 		System.out.println("--------------------------");
 		System.out.println("Ahora te enfrentaras Óxido en un combate y tendras que decidir que movimientos usar. ");
-		
+		System.out.println("Estos son tus movimientos: ");
+		System.out.println("1. Golpe básico");
+		System.out.println("2. Descarga potente");
+		System.out.println("3. Recargar");
+		System.out.println("4. Reparar ");
+
 		
 
 	}
