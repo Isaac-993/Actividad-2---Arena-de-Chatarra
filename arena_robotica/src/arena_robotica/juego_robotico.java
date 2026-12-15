@@ -24,7 +24,7 @@ public class juego_robotico {
 		System.out.println("1. Golpe básico");
 		System.out.println("2. Descarga potente");
 		System.out.println("3. Recargar");
-		System.out.println("4. Reparar ");
+		System.out.println("4. Reparar 	");
 
 		
 
