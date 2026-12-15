@@ -13,9 +13,17 @@ public class juego_robotico {
 		int energia = 6;
 		int VidaOxido = 36;
 		
-		
-		
-		
 	}
+	
+	
+	public static void menu() {
+		System.out.println("INICIACION");
+		System.out.println("--------------------------");
+		System.out.println("Ahora te enfrentaras Óxido en un combate y tendras que decidir que movimientos usar. ");
+		
+		
+
+	}
+	
 
 }
