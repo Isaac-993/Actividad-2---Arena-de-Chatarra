@@ -35,8 +35,25 @@ public class juego_robotico {
 		System.out.println("2. Descarga potente");
 		System.out.println("3. Recargar");
 		System.out.println("4. Reparar 	");
+		System.out.println("--------------------------");
 
 	}
-	
+	public static int golpeBasico(int vidaOxido) {
+	    System.out.println("Le has dado un golpe básico, así que le has quitado 8 puntos de vida.");
+	    vidaOxido -= 8;
+	    if (vidaOxido < 0) {
+	        vidaOxido = 0;
+	    }
+	    
+	    return vidaOxido;
+	}
+	public static int recargar(int energia) {
+	    energia += 3;
 
-}
+	    if (energia > 6) {
+	        energia = 6;
+	    }
+	    
+	    System.out.println("Has recargado 3 puntos de energia. Energía actual: " + energia);
+	    return energia;
+	}
