@@ -71,5 +71,16 @@ public static int recargar(int energia) {
     System.out.println("Has recargado 3 puntos de energia. Energía actual: " + energia);
     return energia;
 }
+public static void menuvida(String vida, int Vida, int energia, int  VidaOxido) {
+	 System.out.println(nombre + " Vida"+ vida + "/30    Energia" + energia "/6       Oxido: " + VidaOxido + "/36");
+		System.out.println("-----Menu Ataques--------");
+		System.out.println("Ahora te enfrentaras Óxido en un combate y tendras que decidir que movimientos usar. ");
+		System.out.println("Estos son tus movimientos: ");
+		System.out.println("1. Golpe básico");
+		System.out.println("2. Descarga potente");
+		System.out.println("3. Recargar");
+		System.out.println("4. Reparar 	");
+	
+	}
 }
 
