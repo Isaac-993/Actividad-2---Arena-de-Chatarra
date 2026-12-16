@@ -11,9 +11,19 @@ public class juego_robotico {
 		String NM = sc.nextLine().toLowerCase();
 		int Vida = 30;
 		int energia = 6;
+		int ataque =8;
+		int superataque=14;
 		int VidaOxido = 36;
-		
-	}
+		while (Vida>0 && VidaOxido>0) {
+			System.out.println("Elige una opcion");
+			boolean valido = false;
+			while (!valido) {
+				
+			}
+		}
+		}
+			
+			
 	
 	
 	public static void menu() {
@@ -25,8 +35,6 @@ public class juego_robotico {
 		System.out.println("2. Descarga potente");
 		System.out.println("3. Recargar");
 		System.out.println("4. Reparar 	");
-
-		
 
 	}
 	
